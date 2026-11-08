@@ -1,44 +1,66 @@
 # LogSuite Website
 
-Static sites for the **LogSuite** app family (GitHub Pages ready).
+Static marketing site for **LogSuite** — four local-first notebooks for professionals.
 
-## Preview
+**Positioning:** Simple, practical notebooks. Completely free. Speak notes when your hands are busy; notes stay on your device. Available on iPhone, iPad, and Mac. No LogSuite account.
+
+Live: https://logstudiodev.github.io/LogSuiteWebSite/  
+Repo: [LogstudioDev/LogSuiteWebSite](https://github.com/LogstudioDev/LogSuiteWebSite)
+
+## Apps
+
+| App | Audience | Site |
+| --- | --- | --- |
+| **MatterLog** | Solo / small-firm attorneys | [`matterlog/`](matterlog/) |
+| **ChartLog** | Clinicians | [`chartlog/`](chartlog/) |
+| **LotLog** | Independent car dealers | [`lotlog/`](lotlog/) |
+| **FieldsLog** | Site leads / GC | [`fieldslog/`](fieldslog/) |
+
+App Store links (as of the current HTML CTAs):
+
+- MatterLog: https://apps.apple.com/app/id6815061669
+- ChartLog: https://apps.apple.com/us/app/chartlog/id6827965052
+- LotLog / FieldsLog: store buttons are placeholders (`#download`) until App Store IDs are published
+
+Optional AI uses the user’s own key (BYOK) inside each app. This site does not host a key howto.
+
+## Layout
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Suite landing (hero + four app tiles) |
+| `assets/` | Shared suite CSS / JS / images |
+| `matterlog/` | MatterLog marketing pages |
+| `chartlog/` | ChartLog marketing pages |
+| `lotlog/` | LotLog marketing pages |
+| `fieldslog/` | FieldsLog marketing pages |
+
+Each app folder typically has `index.html`, `privacy.html`, `terms.html`, and `contact.html`, plus its own `assets/`.
+
+Retired products (RealtyLogs, InspectLog, ClaimLog, and older redirect stubs) were removed from this repo. Do not reintroduce them in docs or links.
+
+## Preview locally
 
 ```bash
 cd LogSuiteWebSite
 python3 -m http.server 8080
 ```
 
-Open:
+Then open:
 
-- `http://localhost:8080/` — suite landing
-- `http://localhost:8080/matterlog/` — MatterLog
-- `http://localhost:8080/chartlog/` — ChartLog
-- `http://localhost:8080/realtylogs/` — RealtyLogs
-- `http://localhost:8080/lotlog/` — LotLog
-- `http://localhost:8080/inspectlog/` — InspectLog
-- `http://localhost:8080/fieldslog/` — FieldsLog
-- `http://localhost:8080/claimlog/` — ClaimLog
+- http://localhost:8080/ — suite landing
+- http://localhost:8080/matterlog/
+- http://localhost:8080/chartlog/
+- http://localhost:8080/lotlog/
+- http://localhost:8080/fieldslog/
 
-## Layout
+Asset paths are relative so subdirectory deploys work.
 
-| Path | Purpose |
-| --- | --- |
-| `index.html` | LogSuite series LP |
-| `matterlog/` | MatterLog marketing site |
-| `chartlog/` | ChartLog marketing site |
-| `realtylogs/` | RealtyLogs marketing site |
-| `lotlog/` | LotLog marketing site |
-| `inspectlog/` | InspectLog marketing site |
-| `fieldslog/` | FieldsLog marketing site |
-| `claimlog/` | ClaimLog marketing site |
+## Edit & deploy
 
-Store display names match folder names. Old redirect stubs (`autolog`, `fieldlog`, `realtylog`, `insurelog`) and retired **PolicyLog** were removed.
+1. Edit files in this directory (`LogSuiteWebSite/`).
+2. Preview with the local server above.
+3. Commit and push to `main` on [LogstudioDev/LogSuiteWebSite](https://github.com/LogstudioDev/LogSuiteWebSite).
+4. GitHub Pages publishes from `main` → https://logstudiodev.github.io/LogSuiteWebSite/
 
-AI API keys are configured in each app (BYOK). Guides open official provider pages from an in-app sheet — this site does not host a key howto.
-
-## GitHub Pages
-
-Published from [LogstudioDev/LogSuiteWebSite](https://github.com/LogstudioDev/LogSuiteWebSite). Live site: https://logstudiodev.github.io/LogSuiteWebSite/
-
-All asset paths are relative so subdirectory deploys work.
+After changing CSS/JS/images that use cache-bust query strings (e.g. `suite.css?v=…`, `banner.jpg?v=…`), bump the version when you want clients to refetch.
