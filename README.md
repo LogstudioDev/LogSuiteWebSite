@@ -2,7 +2,7 @@
 
 Static marketing site for **LogSuite** — four local-first notebooks for professionals.
 
-**Positioning:** Simple, practical notebooks. Completely free. Speak notes when your hands are busy; notes stay on your device. Available on iPhone, iPad, and Mac. No LogSuite account.
+**Positioning:** Simple, practical notebooks. Free to download, with optional Pro. Speak notes when your hands are busy; notes stay on your device. Available on iPhone, iPad, and Mac. No LogSuite account.
 
 Live: https://logstudiodev.github.io/LogSuiteWebSite/  
 Repo: [LogstudioDev/LogSuiteWebSite](https://github.com/LogstudioDev/LogSuiteWebSite)
@@ -22,7 +22,7 @@ App Store links (as of the current HTML CTAs):
 - ChartLog: https://apps.apple.com/us/app/chartlog/id6827965052
 - LotLog / FieldsLog: store buttons are placeholders (`#download`) until App Store IDs are published
 
-Optional AI uses the user’s own key (BYOK) inside each app. This site does not host a key howto.
+Optional One-Tap Organize is hosted by LogStudio. Users do not paste third-party API keys. Note text is sent only after in-app consent; raw audio is never sent.
 
 ## Layout
 
