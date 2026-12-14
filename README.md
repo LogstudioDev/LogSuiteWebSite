@@ -19,8 +19,9 @@ Repo: [LogstudioDev/LogSuiteWebSite](https://github.com/LogstudioDev/LogSuiteWeb
 App Store links (as of the current HTML CTAs):
 
 - MatterLog: https://apps.apple.com/app/id6815061669
-- ChartLog: https://apps.apple.com/us/app/chartlog/id6827965052
-- LotLog / FieldsLog: store buttons are placeholders (`#download`) until App Store IDs are published
+- ChartLog: https://apps.apple.com/app/id6827965052
+- LotLog: https://apps.apple.com/app/id6827966539
+- FieldsLog: https://apps.apple.com/app/id6815160003
 
 Optional One-Tap Organize is hosted by LogStudio. Users do not paste third-party API keys. Note text is sent only after in-app consent; raw audio is never sent.
 
